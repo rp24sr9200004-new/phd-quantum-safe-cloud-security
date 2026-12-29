@@ -1,0 +1,17 @@
+
+# Python Data Types
+
+research = "Quantum-Safe Cloud Security"
+year = 2026
+accuracy = 98.5
+is_research_started = True
+
+print("Research:", research)
+print("Year:", year)
+print("Accuracy:", accuracy)
+print("Research started:", is_research_started)
+
+print(type(research))
+print(type(year))
+print(type(accuracy))
+print(type(is_research_started))
