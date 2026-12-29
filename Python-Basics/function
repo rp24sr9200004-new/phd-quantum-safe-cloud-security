@@ -1,0 +1,25 @@
+
+# Python Functions
+# Cloud Security Score Checking
+
+def check_security(score):
+
+    if score >= 90:
+        return "Excellent Security"
+
+    elif score >= 70:
+        return "Good Security"
+
+    else:
+        return "Security Needs Improvement"
+
+
+# Calling the function
+
+result1 = check_security(95)
+result2 = check_security(75)
+result3 = check_security(50)
+
+print("Server 1:", result1)
+print("Server 2:", result2)
+print("Server 3:", result3)
