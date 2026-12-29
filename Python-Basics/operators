@@ -1,0 +1,16 @@
+
+# Python Operators
+
+a = 20
+b = 5
+
+# Arithmetic operators
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
+
+# Comparison operators
+print("Is a greater than b?", a > b)
+print("Are a and b equal?", a == b)
+print("Is a less than b?", a < b)
