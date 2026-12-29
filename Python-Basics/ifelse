@@ -1,0 +1,11 @@
+
+# Python Conditional Statements
+
+security_score = 85
+
+if security_score >= 90:
+    print("Excellent Security")
+elif security_score >= 70:
+    print("Good Security")
+else:
+    print("Security Needs Improvement")
