@@ -1,0 +1,28 @@
+
+# Python Lists and Dictionaries
+
+# List of quantum-safe algorithms
+
+algorithms = ["ML-KEM", "ML-DSA", "SLH-DSA"]
+
+print("Quantum-Safe Algorithms:")
+
+for algorithm in algorithms:
+    print(algorithm)
+
+
+# Dictionary containing research information
+
+research = {
+    "research_area": "Quantum-Safe Cloud Security",
+    "algorithm": "ML-KEM",
+    "year": 2026,
+    "platform": "Cloud Computing"
+}
+
+print("\nResearch Information:")
+
+print("Research Area:", research["research_area"])
+print("Algorithm:", research["algorithm"])
+print("Year:", research["year"])
+print("Platform:", research["platform"])
